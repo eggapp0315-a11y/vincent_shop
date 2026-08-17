@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css') }}">
+    <title>shop</title>
+</head>
+<body>
+    <!--購物車連結-->
+<div class="navbar">
+    <a href="/View_product">View product</a>
+</div>
+
+<div class="food_picture">
+    <img src="{{ url_for('static', filename='food.jpg')}}" class="profile-img">
+    <a href="/applecake" class="btn-details">
+        view more <span class="arrow">→</span>
+    </a>
+    <img src="{{ url_for('static', filename='food2.jpg')}}" class="profile-img">
+<!-- href 裡面填寫點擊後要跳轉的詳細頁面檔名或網址 -->
+    <a href="/Dried_scallops" class="btn-details">
+        view more <span class="arrow">→</span>
+    </a>
+
+
+</div>
+    
+</body>
+</html>

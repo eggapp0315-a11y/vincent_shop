@@ -1,0 +1,112 @@
+body{
+    background-color: black;
+
+}
+
+
+.navbar {
+    margin-top: 20px;
+    background: #17264b;    /* 導航列深藍黑背景 */
+    padding: 15px;          /* 內距 */
+    display: flex;          /* 使用 flex 排版 */
+    justify-content: flex-start; /* 靠左 */
+    border-radius: 15px;
+    gap: 30px;              /* 間距30px */
+}
+
+.navbar a {
+    color: #f1f5f9;         /* 導航文字改為亮白 */
+    text-decoration: none;  /* 移除底線 */
+    font-size: 30px;        /* 字體大小 */
+}
+
+.navbar a:hover {
+    color: #38bdf8;         /* 滑鼠移上變亮藍色 */
+}
+ 
+
+.profile-img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;  /* 確保照片縮放時不會變形 */
+    margin-left: 200px;
+    margin-top: 5px;
+    border-radius: 40px;
+}
+
+/* ==========================================
+   🔍 看詳情按鈕樣式
+   ========================================== */
+.btn-details {
+    display: inline-flex;       /* 讓文字與箭頭完美置中並排 */
+    align-items: center;        /* 垂直置中 */
+    justify-content: center;    /* 水平置中 */
+    gap: 8px;                   /* 文字與箭頭的間距 */
+    
+    padding: 10px 24px;         /* 按鈕內距：上下 10px，左右 24px */
+    background-color: #0284c7;  /* 使用您的深天藍色主題 */
+    color: #ffffff !important;  /* 強制字體維持白色，不被全域連結影響 */
+    text-decoration: none;      /* 移除底線 */
+    font-size: 16px;            /* 字體大小 */
+    font-weight: bold;          /* 字體加粗 */
+    border-radius: 30px;        /* 膠囊形圓角，非常有現代感 */
+    
+    box-shadow: 0 4px 10px rgba(2, 132, 199, 0.2); /* 淡淡的藍色陰影 */
+    transition: all 0.3s ease;  /* 讓所有動畫效果在 0.3 秒內平滑發生 */
+    cursor: pointer;            /* 滑鼠移上去變成小手 */
+}
+
+/* 箭頭的預設準備動作 */
+.btn-details .arrow {
+    transition: transform 0.3s ease; /* 讓箭頭移動時有動畫 */
+}
+
+/* ==========================================
+   ✨ 滑鼠移上去時的動態效果 (Hover)
+   ========================================== */
+.btn-details:hover {
+    background-color: #0369a1;  /* 背景顏色變深藍（跟您原有的 button 互動一致） */
+    transform: translateY(-3px); /* 按鈕微微往上浮起 3 像素 */
+    box-shadow: 0 6px 15px rgba(2, 132, 199, 0.4); /* 陰影加深，更有立體感 */
+}
+
+/* 當滑鼠移上按鈕時，讓裡面的箭頭偷偷往右移 5 像素 */
+.btn-details:hover .arrow {
+    transform: translateX(5px);
+}
+
+.text {
+    font-size: 30px;
+    color: white;
+}
+
+
+.square {
+    width: 800px;          /* 寬度從 900px 縮小一點，更適合放卡片文字 */
+    height: auto;          /* 💡 重點：改成 auto，讓圖案高度隨文字自動伸展，才不會卡死 */
+    min-height: 300px;     /* 設定一個保底的最小高度 */
+    background: #38bdf8;   /* 您的亮藍色 */
+    border-radius: 40px;   /* 圓角（20% 有時候在固定尺寸下會變形，改用 px 固定圓角） */
+    padding: 40px;         /* 內距：讓文字絕對不會貼到圖案邊緣 */
+    margin: 30px auto;     /* 💡 重點：自動置中，不需要手動用 margin-left 盲猜位置 */
+
+    position: absolute;
+    top: 170px;     /* 距離頂部 20px，可自行調整 */
+    right: 100px;   /* 距離右側 20px，可自行調整 */
+    margin: 0; 
+    
+    /* 讓圖案內部的文字垂直、水平絕對置中（可選） */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start; /* 文字靠左對齊，但整體在正方形內置中 */
+}
+
+
+h1{
+    margin-top: auto;
+    margin-left: 200px;
+    color: aliceblue;
+    font-size: 60px;
+
+}
